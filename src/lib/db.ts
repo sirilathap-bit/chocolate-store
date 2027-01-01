@@ -18,8 +18,9 @@ export const pool =
     ssl: {
       rejectUnauthorized: false
     },
-    max: 10,
-    idleTimeoutMillis: 30000
+    max: 5,
+    idleTimeoutMillis: 20000,
+    connectionTimeoutMillis: 10000
   });
 
 if (process.env.NODE_ENV !== 'production') {
